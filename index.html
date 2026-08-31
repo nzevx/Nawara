@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Iram ♡</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating background -->
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+    <div class="cloud cloud3"></div>
+
+    <div class="sparkles"></div>
+    <div class="hearts"></div>
+    <div class="glitter-field" id="glitterField"></div>
+
+    <!-- OPENING -->
+    <section id="opening" class="screen active">
+
+        <div class="tiny-stars">✦　⋆　✧　⋆　✦</div>
+
+        <div class="cat-container">
+            <div class="cat orange">🐈</div>
+        </div>
+
+        <p class="small-text">someone left something for you...</p>
+
+        <h1>Good morning,<br><span>my Roo ♡</span></h1>
+
+        <p class="subtitle">
+            I know you're probably sleeping right now...
+            <br>
+            but I wanted you to have something waiting for you when you wake up.
+        </p>
+
+        <button onclick="openLetter()">
+            Open it, Roo ♡
+        </button>
+
+    </section>
+
+
+    <!-- LETTER -->
+    <section id="letter" class="screen">
+
+        <div class="envelope">💌</div>
+
+        <h2>A little letter<br>for my favorite girl</h2>
+
+        <div class="letter-box">
+
+            <p>
+                Enty rouhh w enty jweji, enty lehwee eli netnafs bihh.
+            </p>
+
+            <p>
+                N7bkk yee rouh errouh w rani dima maak fl behy wl khayebb.
+            </p>
+
+            <p>
+                Nharek yinna yee einayaa, w rani nhbk nmoutt alikk
+                w nhimm fz hweek zee nawartii.
+            </p>
+
+            <p class="signature">
+                — Mr Long Legs
+            </p>
+
+        </div>
+
+        <button onclick="showUs()">
+            There's more... ✨
+        </button>
+
+    </section>
+
+
+    <!-- US (CATS) -->
+    <section id="us" class="screen">
+
+        <h2>Different places.<br>Same little world.</h2>
+
+        <p class="subtitle">
+            Tap them.
+        </p>
+
+        <div class="us-cats" id="usCats" onclick="bringTogether()">
+            <div class="cat black">🐈‍⬛</div>
+            <div class="heart-between" id="heartBetween">♡</div>
+            <div class="cat orange">🐈</div>
+        </div>
+
+        <p class="subtitle us-caption" id="usCaption">
+            One of us stayed up too late again. Probably me.
+        </p>
+
+        <button onclick="showThings()" id="usNextBtn" class="hidden-btn">
+            Keep going ✨
+        </button>
+
+    </section>
+
+
+    <!-- THINGS I LOVE + REMINDERS (MERGED SECTION) -->
+    <section id="things-section" class="screen">
+
+        <h2>Little things ✨</h2>
+
+        <p class="subtitle">
+            Tap them. All of them, if you want.
+        </p>
+
+        <div class="cards things-grid">
+
+            <div class="card" onclick="reveal(this)">
+                <div class="card-front">✦</div>
+                <div class="card-back">
+                    Dhahktk haka lila njmtch nansiha w bekya fii belii.
+                </div>
+            </div>
+
+            <div class="card" onclick="reveal(this)">
+                <div class="card-front">✦</div>
+                <div class="card-back">
+                    Galbek el abyedhh w taybv.
+                </div>
+            </div>
+
+            <div class="card" onclick="reveal(this)">
+                <div class="card-front">✦</div>
+                <div class="card-back">
+                    El jaww mtek entyy eli omri mbch nlga kifo.
+                </div>
+            </div>
+
+            <div class="card" onclick="reveal(this)">
+                <div class="card-front">✦</div>
+                <div class="card-back">
+                    Roeya w Farawla eli khalitinj nchoufhm ana wahdii.
+                </div>
+            </div>
+
+            <div class="card" onclick="reveal(this)">
+                <div class="card-front">✦</div>
+                <div class="card-back">
+                    Kifh roghm lechtihh whak kweyaa brcha machallah.
+                </div>
+            </div>
+
+            <div class="card" onclick="reveal(this)">
+                <div class="card-front">✦</div>
+                <div class="card-back">
+                    Yomna eli fik eli mychoufha hadd ghiri.
+                </div>
+            </div>
+
+            <div class="card" onclick="reveal(this)">
+                <div class="card-front">✦</div>
+                <div class="card-back">
+                    El energy mteek eli ttswrich gdch tkhalinj farhann w nartehh.
+                </div>
+            </div>
+
+        </div>
+
+        <button onclick="showStrawberry()">
+            Continue ✨
+        </button>
+
+    </section>
+
+
+    <!-- SECRET STRAWBERRY -->
+    <section id="strawberry-section" class="screen">
+
+        <h2>Wait...</h2>
+
+        <p class="subtitle">
+            There's something small hidden on this screen.
+            <br>
+            You know how you get about finding things. Go on.
+        </p>
+
+        <div class="hidden-field" id="hiddenField">
+            <span class="decoy">✦</span>
+            <span class="decoy">⋆</span>
+            <span class="decoy">✧</span>
+            <span class="the-strawberry" onclick="foundStrawberry()">🍓</span>
+            <span class="decoy">✦</span>
+            <span class="decoy">⋆</span>
+            <span class="decoy">✧</span>
+            <span class="decoy">⋆</span>
+        </div>
+
+        <div id="strawberryReveal" class="strawberry-reveal hidden-el">
+            <p class="found-text">You found it 🍓</p>
+            <p class="found-text">Of course you did.</p>
+            <p class="found-text signature">n3ch9k wnmoutt alik ye Farawla.</p>
+
+            <button onclick="finalSection()">
+                Keep going ♡
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- FINAL -->
+    <section id="final" class="screen">
+
+        <div class="final-cat" id="finalCat">🐈‍⬛　　　🐈</div>
+
+        <h1 id="finalTitle">One last thing...</h1>
+
+        <div id="finalStep0">
+            <button onclick="playFinal()">
+                Open it ♡
+            </button>
+        </div>
+
+        <div id="finalSteps" class="hidden-el">
+
+            <p class="final-text" data-step="1">
+                If you ever wake up feeling like
+                you're not enough...
+            </p>
+
+            <p class="final-text" data-step="2">
+                come back here.
+            </p>
+
+            <p class="final-text" data-step="3">
+                And remember that somewhere,
+                there's a man who looks at you
+                and thinks...
+            </p>
+
+            <div class="big-love" data-step="4">
+                "That's my girl."
+            </div>
+
+            <p class="final-text" data-step="5">
+                My Roo.<br>
+                My Farawla. 🍓<br>
+                My little orange cat. 🐈
+            </p>
+
+            <div class="forever" data-step="6">
+                n7bk yee rou7 erou77 ♡
+            </div>
+
+            <button data-step="6" onclick="createHeartExplosion()">
+                Stay here with me ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
